@@ -18,3 +18,4 @@
 | 일제강점기와 광복 뒤 경남 유일 고등교육기관, 한국전쟁 때 미8군 임시 사령부와 비행장, 박물관 수산해양 소장 최대와 실러캔스, 청운관 로비 부경고사우루스 | 영어 위키백과 「Pukyong National University」 https://en.wikipedia.org/wiki/Pukyong_National_University |
 | 용당캠퍼스 별칭 드래곤밸리, 24시간 열람실 미래로, 박물관 청운관 1, 2층 | 한국어 위키백과 「국립부경대학교」 https://ko.wikipedia.org/wiki/국립부경대학교 |
 | 뿌공이는 부산 갈매기를 본뜬 캐릭터(2021 공모 당선작) | https://www.asiae.co.kr/en/article/2021123010214543278 (2026-12-03 확인, 위키백과의 기러기 설명 대신) |
+| 2025년 봄 대동제(5월 27~29일), 게임 속 이달의 행사 | https://kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20250528.99099007562 |
