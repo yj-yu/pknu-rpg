@@ -99,5 +99,132 @@
    "t": "대학본부 앞은 평지라서 서류 들고 뛰어도 덜 힘들어요.",
    "en": "In front of the administration building it's flat, so running with paperwork is easier."
   }
+ ],
+ "seasons": [
+  {
+   "id": "start",
+   "months": [
+    3
+   ],
+   "icon": "🎒",
+   "t": "개강 첫 주",
+   "en": "First week of class",
+   "hint": "학술정보관에서 학생증 찍고 들어가 보기",
+   "hintEn": "Tap in at the Library with your student ID",
+   "rx": "학술정보관",
+   "xp": 50,
+   "say": "개강하니 정문 앞 대학가가 갑자기 시끄러워졌어요.",
+   "sayEn": "Class started, and the streets by the Main Gate got loud overnight."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "강의동 빈 강의실 하나 찾기",
+   "hintEn": "Find an empty lecture room",
+   "kind": "lecture",
+   "xp": 60,
+   "say": "중간고사 기간이라 미래로 열람실 불이 밤새 켜져 있어요.",
+   "sayEn": "It's midterm season, so the 24-hour reading room stays lit all night."
+  },
+  {
+   "id": "fest",
+   "months": [
+    5
+   ],
+   "icon": "🎉",
+   "t": "축제 주간",
+   "en": "Festival week",
+   "hint": "대학극장 쪽으로 공연 보러 가기",
+   "hintEn": "Head to the University Theater for a show",
+   "rx": "대학극장",
+   "xp": 60,
+   "say": "축제 주간에는 평지 캠퍼스라 무대 소리가 끝까지 들려요.",
+   "sayEn": "During festival week the campus is so flat the stage carries all the way across."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "학술정보관에서 마지막 정리",
+   "hintEn": "Last review at the Library",
+   "kind": "library",
+   "xp": 60,
+   "say": "기말 끝나면 광안리 가서 바다만 보다 올 거예요.",
+   "sayEn": "After finals I'm going to Gwangalli to stare at the sea."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "🌊",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "수산과학관에 들러 방학 실험실 분위기 보기",
+   "hintEn": "Look in on summer lab work at the Fisheries Science Building",
+   "rx": "수산과학관",
+   "xp": 50,
+   "say": "방학에도 수조 물고기 밥은 누군가 줘야 하니까 연구실은 문을 열어요.",
+   "sayEn": "Even on break someone has to feed the tank fish, so the labs stay open."
+  },
+  {
+   "id": "sem2",
+   "months": [
+    9
+   ],
+   "icon": "🗓️",
+   "t": "2학기 개강",
+   "en": "Fall semester begins",
+   "hint": "대학본부에서 서류 챙기기",
+   "hintEn": "Pick up paperwork at the administration building",
+   "rx": "대학본부",
+   "xp": 50,
+   "say": "2학기 첫날엔 용당 가는 셔틀이 유난히 붐벼요.",
+   "sayEn": "On the first day of fall semester the Yongdang shuttle is extra packed."
+  },
+  {
+   "id": "museum",
+   "months": [
+    11
+   ],
+   "icon": "🦕",
+   "t": "가을 박물관 나들이",
+   "en": "Fall museum visit",
+   "hint": "청운관에서 부경고사우루스 인사하기",
+   "hintEn": "Say hi to Pukyongosaurus in Cheongun Hall",
+   "rx": "청운관",
+   "xp": 60,
+   "say": "선선해지니 청운관 박물관 보러 오는 동네 아이들이 많아졌어요.",
+   "sayEn": "Now that it's cooler, more local kids come to the Cheongun Hall museum."
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "icon": "❄️",
+   "t": "겨울방학과 졸업",
+   "en": "Winter break and graduation",
+   "hint": "기숙사 들러 짐 싸는 친구 배웅하기",
+   "hintEn": "See a friend off as they pack up at the dorm",
+   "kind": "dorm",
+   "xp": 50,
+   "say": "겨울 바닷바람은 기숙사 창문을 꼭 한 번씩 흔들어요.",
+   "sayEn": "The winter sea wind always rattles the dorm windows."
+  }
  ]
 }
