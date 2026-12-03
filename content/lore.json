@@ -1,0 +1,103 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "여기 캠퍼스는 진짜 평지예요. 부산에서 이게 얼마나 귀한지 몰라요.",
+   "en": "This campus is truly flat. You have no idea how rare that is in Busan."
+  },
+  {
+   "t": "마스코트가 둘이에요. 향유고래 백경이랑 기러기 뿌공이요.",
+   "en": "We have two mascots: Baekgyeong the sperm whale and Ppugong the wild goose."
+  },
+  {
+   "t": "수업 끝나고 조금만 걸으면 광안리 바다예요. 이게 숨은 장점이에요.",
+   "en": "A short walk after class and you're at Gwangalli beach. That's the hidden perk."
+  },
+  {
+   "t": "정문 건너편은 경성대랑 같이 쓰는 대학가라 저녁엔 늘 북적여요.",
+   "en": "Across from the main gate is a college street we share with Kyungsung University. Always busy at night."
+  },
+  {
+   "t": "용당캠퍼스 가는 셔틀 시간은 꼭 챙겨요. 놓치면 하루가 꼬여요.",
+   "en": "Keep track of the shuttle to Yongdang Campus. Miss it and your day gets tangled."
+  },
+  {
+   "t": "용당캠퍼스를 드래곤밸리라고도 부른대요. 이름은 제일 멋있어요.",
+   "en": "Yongdang Campus is also called Dragon Valley. Best name by far."
+  },
+  {
+   "t": "교훈이 '미래를 우리 손으로'래요. 오늘은 제 손으로 과제부터 끝낼게요.",
+   "en": "The motto is 'The future in our hands.' Today my hands are finishing an assignment first."
+  },
+  {
+   "t": "조금 걸어가면 유엔기념공원이 나와요. 조용히 생각 정리하기 좋아요.",
+   "en": "A short walk away is the UN Memorial Cemetery. Good for quiet thinking."
+  },
+  {
+   "t": "2026년이 통합 30주년이래요. 두 학교가 만나서 생긴 학교예요.",
+   "en": "2026 marks 30 years since two schools merged to make this one."
+  },
+  {
+   "t": "수산대 시절부터 이어져서 캠퍼스 안에 양어장도 있어요.",
+   "en": "Since it goes back to the fisheries college, there's even a fish farm on campus."
+  },
+  {
+   "t": "실습선 가야호를 타고 바다로 나가는 친구들이 있어요. 부럽기도 하고 멀미 걱정도 되고요.",
+   "en": "Some friends head out to sea on the training ship Gaya. I'm jealous and also worried about seasickness."
+  },
+  {
+   "t": "바닷바람 부는 날엔 머리 정리는 그냥 포기해요.",
+   "en": "On days the sea wind blows, I just give up on my hair."
+  },
+  {
+   "t": "한국전쟁 땐 여기가 비행장이었대요. 평지인 데는 이유가 있었나 봐요.",
+   "en": "During the Korean War this was an airfield. Maybe that's why it's so flat."
+  },
+  {
+   "t": "중앙도서관 24시간 열람실 이름이 '미래로'래요. 밤새는 사람들의 집이죠.",
+   "en": "The library's 24-hour reading room is called Miraero. Home for all-nighters."
+  }
+ ],
+ "near": [
+  {
+   "rx": "청운관",
+   "t": "청운관 로비에 공룡이 서 있어요. 이름이 부경고사우루스래요.",
+   "en": "There's a dinosaur in the Cheongun Hall lobby. It's called Pukyongosaurus."
+  },
+  {
+   "rx": "청운관",
+   "t": "청운관 박물관에는 실러캔스 박제도 있대요. 실물 보면 신기해요.",
+   "en": "The museum in Cheongun Hall even has a coelacanth specimen. It's wild in person."
+  },
+  {
+   "rx": "학술정보관",
+   "t": "여기 오면 다들 목소리가 작아져요. 시험 기간엔 자리 찾기가 퀘스트예요.",
+   "en": "Everyone gets quiet here. During exams, finding a seat is a quest."
+  },
+  {
+   "rx": "수산과학관",
+   "t": "수산과학관 근처에선 물고기 얘기가 자연스럽게 들려요.",
+   "en": "Near the Fisheries Science Building, fish talk just happens."
+  },
+  {
+   "rx": "양어장|수조실험동",
+   "t": "이 근처 수조 속 물고기들은 저보다 규칙적으로 살아요.",
+   "en": "The fish in the tanks around here live more regular lives than I do."
+  },
+  {
+   "rx": "부산행복기숙사",
+   "t": "기숙사에서 광안리까지 산책하는 게 제 저녁 루틴이에요.",
+   "en": "Walking from the dorm to Gwangalli is my evening routine."
+  },
+  {
+   "rx": "체육관",
+   "t": "체육관 다녀오면 바다 보러 갈 힘이 남아 있을지 모르겠어요.",
+   "en": "After the gym I'm not sure I'll have energy left to go see the sea."
+  },
+  {
+   "rx": "대학본부",
+   "t": "대학본부 앞은 평지라서 서류 들고 뛰어도 덜 힘들어요.",
+   "en": "In front of the administration building it's flat, so running with paperwork is easier."
+  }
+ ]
+}
