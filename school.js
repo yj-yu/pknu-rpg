@@ -126,6 +126,36 @@ window.SCHOOL = {
    "kind": "dorm",
    "goal": 3,
    "xp": 80
+  },
+  {
+   "id": "office",
+   "t": [
+    "본부와 행정 건물 2곳",
+    "2 admin buildings"
+   ],
+   "kind": "admin",
+   "goal": 2,
+   "xp": 60
+  },
+  {
+   "id": "qengr",
+   "t": [
+    "공학 계열 건물 3곳",
+    "3 engineering buildings"
+   ],
+   "rx": "공학|공대|IT|정보|전자|기계|컴퓨터",
+   "goal": 3,
+   "xp": 75
+  },
+  {
+   "id": "qsci",
+   "t": [
+    "자연과학 건물 3곳",
+    "3 natural science buildings"
+   ],
+   "rx": "자연과학|과학관|생명|화학|물리",
+   "goal": 3,
+   "xp": 75
   }
  ],
  "testBuilding": "대학본부"
