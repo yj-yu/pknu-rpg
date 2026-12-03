@@ -9,3 +9,11 @@
 | 양어장, 수조실험동, 수산질병관리원, 유엔기념공원, 경성대 문화골목 | OpenStreetMap 건물, 면 이름 |
 | 건물, 길, 명소 | OpenStreetMap(© OpenStreetMap contributors, ODbL), 캠퍼스 경계 way 480816518 |
 | 완전 평지 캠퍼스, 마스코트 백경이와 뿌공이, 백경탑 1971년과 2011년 이전, 백경호, 박물관 1984년 개관과 이전, 1941년 부산고등수산학교, 1924년 보수동 공업보습학교, 실습선 가야호와 탐양호 | https://ko.wikipedia.org/wiki/국립부경대학교 (2026-12-03 확인) |
+
+## 학교 상식 더한 출처 (2026-12-03, 두 번째)
+
+| 내용 | 출처 |
+| --- | --- |
+| 교훈 '미래를 우리 손으로' | 한국민족문화대백과사전 「부경대학교」 https://encykorea.aks.ac.kr/Article/E0024091 |
+| 일제강점기와 광복 뒤 경남 유일 고등교육기관, 한국전쟁 때 미8군 임시 사령부와 비행장, 박물관 수산해양 소장 최대와 실러캔스, 청운관 로비 부경고사우루스 | 영어 위키백과 「Pukyong National University」 https://en.wikipedia.org/wiki/Pukyong_National_University |
+| 용당캠퍼스 별칭 드래곤밸리, 24시간 열람실 미래로, 박물관 청운관 1, 2층 | 한국어 위키백과 「국립부경대학교」 https://ko.wikipedia.org/wiki/국립부경대학교 |
