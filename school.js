@@ -1,5 +1,5 @@
 /* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
-   지금 campus.json 과 start 는 공용 뼈대(경북대 지도)를 임시로 쓴다. 실제 캠퍼스 지도를 맞출 때 start, yaw, quests 를 함께 바꾼다. */
+   지도는 국립부경대학교 대연캠퍼스(OSM). start 는 용소로 정문 안쪽, yaw 는 동쪽(캠퍼스 안)을 본다. */
 window.SCHOOL = {
  "id": "pknu",
  "short": [
@@ -15,10 +15,10 @@ window.SCHOOL = {
   "Daeyeon campus"
  ],
  "start": [
-  320,
-  581
+  -372,
+  60
  ],
- "yaw": -2.567,
+ "yaw": 1.5708,
  "titles": [
   [
    1,
@@ -37,8 +37,8 @@ window.SCHOOL = {
   ],
   [
    8,
-   "연못 벤치 단골",
-   "Pond Bench Regular"
+   "백경광장 단골",
+   "Baekgyeong Plaza Regular"
   ],
   [
    12,
@@ -68,6 +68,16 @@ window.SCHOOL = {
  ],
  "quests": [
   {
+   "id": "sea",
+   "t": [
+    "수산, 해양 건물 세 곳 둘러보기",
+    "Visit three fisheries and ocean buildings"
+   ],
+   "rx": "수산|해양|양어장|수조",
+   "goal": 3,
+   "xp": 90
+  },
+  {
    "id": "lib",
    "t": [
     "도서관 찾아가기",
@@ -90,11 +100,11 @@ window.SCHOOL = {
   {
    "id": "food",
    "t": [
-    "식당과 카페 두 곳 찾기",
-    "Find two places to eat"
+    "교내 식당, 카페 찾기",
+    "Find a place to eat on campus"
    ],
    "kind": "food",
-   "goal": 2,
+   "goal": 1,
    "xp": 60
   },
   {
@@ -118,7 +128,7 @@ window.SCHOOL = {
    "xp": 80
   }
  ],
- "testBuilding": "본관"
+ "testBuilding": "대학본부"
 };
 document.documentElement.style.setProperty("--c1", "#004a98");
 document.documentElement.style.setProperty("--c2", "#00a0e9");
