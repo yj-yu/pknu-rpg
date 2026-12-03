@@ -176,3 +176,14 @@ window.SCHOOL.landmarks = [
  {"id": "woongbi", "kind": "obelisk", "at": [-109.6, 30.8], "name": ["웅비탑", "Woongbi Tower"], "about": ["창학 100주년을 기념해 2024년에 세운 14미터 탑이에요.", "A 14-meter tower raised in 2024 for the 100th anniversary of the school's founding."], "h": 11, "r": 1.3, "color": "#dcdad3"},
  {"id": "baekgyeong", "kind": "sculpture", "at": [-233.7, 155], "name": ["백경탑", "Baekgyeong Tower"], "about": ["부경대의 흰 고래 백경을 기리는 탑.", "A tower named for Baekgyeong, PKNU's white whale."], "style": "ring", "h": 6}
 ];
+
+/* 교내 셔틀(공용 school-routes.js): loop는 campus-traffic.js 의 고리 이름, stops는 [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리] */
+window.SCHOOL.shuttle = Object.assign({ loop: "east", stops: [
+    ["gate", "정문", "Main Gate", null, [-380, 62], 3.5],
+    ["hq", "대학본부", "Administration Building", "대학본부", null, 3.5],
+    ["lib", "학술정보관", "Academic Information Hall", null, [-176, 227], 3.5],
+    ["eng", "공학1관", "College of Engineering 1", "공학1관", null, 3.5],
+    ["dorm", "행복기숙사", "Happy Dormitory", null, [5, 240], 3.5],
+    ["fish", "수산과학관", "College of Fisheries Science", "수산과학관", null, 3.5],
+    ["gaon", "가온관", "Gaon Building", null, [-100, 60], 3.5]
+  ] }, window.SCHOOL.shuttle || {});
