@@ -222,3 +222,5 @@ window.SCHOOL.menu = [["돼지국밥", "Pork and rice soup", "🍲", 1.14, 190],
 
 /* 화면(공용 갈래 줄 campus-dock.js): 학교 대표 기능을 아래 줄에 바로 꺼내 둔다 */
 window.SCHOOL.ui = Object.assign({ pin: ["fishing"] }, window.SCHOOL.ui || {});
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 위키백과(구 본관 철거 뒤 새 본관), 대학저널 2014년 인문사회경영관 준공 기사(14층, 새 랜드마크), 아주경제 2024년 수산과학관 14층 증축 기사, 위키미디어 공용 사진 목록. 70~80년대 강의동은 콘크리트와 벽돌, 고층 새 건물은 유리와 화강석(재질 서술 자료는 적음)
+window.SCHOOL.facades = { mix: {"ribbon": 0.45, "brick": 0.3, "stone": 0.15, "glass": 0.1}, names: [["대학본부", "stone"], ["학술정보관", "stone"], ["인문사회경영관|창의관|가온관|미래관", "glass"], ["해양공동연구관|장영실관", "stone"], ["행복기숙사|세종[12]관", "dorm"]], tint: {"ribbon": "#f0ece4"} };
