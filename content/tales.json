@@ -570,7 +570,14 @@
   }
  ],
  "clubs": [
-  null,
+  {
+   "n": "백경클래식기타연구회",
+   "d": "공연 분과 클래식 기타 동아리. 천막 안에서 줄 고르는 소리가 먼저 들린다.",
+   "en": {
+    "n": "Baekgyeong Classical Guitar Society",
+    "d": "A classical guitar club from the performance division. The first thing you hear from the tent is someone tuning strings."
+   }
+  },
   {
    "n": "야구 동아리 모비딕",
    "d": "KUSF 클럽챔피언십에 나가는 야구 동아리. 천막 앞에서 캐치볼 한 번 해 보라고 글러브를 건넨다.",
@@ -580,8 +587,22 @@
    }
   },
   null,
-  null,
-  null,
+  {
+   "n": "바둑 동아리 용마기우회",
+   "d": "취미교양 분과 바둑 동아리. 바둑판 하나 펴 두고 처음 온 사람에게 오목부터 가르쳐 준다.",
+   "en": {
+    "n": "Yongma Baduk Club",
+    "d": "A baduk club from the hobby division. One board on the table, and newcomers start with a game of omok."
+   }
+  },
+  {
+   "n": "천문학술연구회",
+   "d": "학술 분과 천문 동아리. 낮에는 태양 필터를 끼운 망원경으로 흑점을 보여 준다.",
+   "en": {
+    "n": "Astronomy Research Society",
+    "d": "An astronomy club from the academic division. By day they show sunspots through a telescope with a solar filter."
+   }
+  },
   null
  ]
 }
