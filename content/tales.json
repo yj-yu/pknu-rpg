@@ -9,43 +9,89 @@
    "xp": 80,
    "steps": [
     {
-     "at": {"near": "^수산과학관$"},
+     "at": {
+      "near": "^수산과학관$"
+     },
      "n": "수산과학관",
      "t": "1941년 부산고등수산학교로 시작한 수산 교육이 여기까지 이어진다. 한때는 경남에서 하나뿐인 고등교육기관이었다.",
-     "en": {"n": "Fisheries Science Building", "t": "Fisheries education that began in 1941 at the Busan Higher Fisheries School carries on here. For a while it was the only higher education institution in South Gyeongsang."}
+     "en": {
+      "n": "Fisheries Science Building",
+      "t": "Fisheries education that began in 1941 at the Busan Higher Fisheries School carries on here. For a while it was the only higher education institution in South Gyeongsang."
+     }
     },
     {
-     "at": {"c": [-233.7, 155]},
+     "at": {
+      "c": [
+       -233.7,
+       155
+      ]
+     },
      "n": "백경탑",
      "t": "1971년 개교 30주년에 세운 탑. 이름은 실습선 백경호에서 왔고, 바다에서 돌아오지 못한 젊은 해양인을 기린다. 잠깐 조용히 서 있다 가자.",
-     "en": {"n": "Baekgyeong Tower", "t": "Raised in 1971 for the school's 30th anniversary. It takes its name from the training ship Baekgyeong and remembers young seafarers who never came home. Stand quietly for a moment."}
+     "en": {
+      "n": "Baekgyeong Tower",
+      "t": "Raised in 1971 for the school's 30th anniversary. It takes its name from the training ship Baekgyeong and remembers young seafarers who never came home. Stand quietly for a moment."
+     }
     },
     {
-     "at": {"near": "^청운관$"},
+     "at": {
+      "near": "^청운관$"
+     },
      "n": "청운관 박물관",
      "t": "대학 박물관은 1984년 옛 도서관에서 문을 열었다가 용당으로 갔고, 2005년에 다시 대연으로 돌아왔다. 이사를 두 번 한 박물관이다.",
-     "en": {"n": "Cheongun Hall Museum", "t": "The university museum opened in 1984 in the old library, moved to Yongdang, and came back to Daeyeon in 2005. A museum that has moved house twice."}
+     "en": {
+      "n": "Cheongun Hall Museum",
+      "t": "The university museum opened in 1984 in the old library, moved to Yongdang, and came back to Daeyeon in 2005. A museum that has moved house twice."
+     }
     },
     {
-     "at": {"spot": "field", "area": "^대운동장$"},
+     "at": {
+      "spot": "field",
+      "area": "^대운동장$"
+     },
      "n": "대운동장",
      "t": "한국전쟁 때 이 일대는 미8군 임시 사령부와 비행장으로 쓰였다. 부산에서 보기 드문 완전한 평지 캠퍼스가 된 사연이 여기 있는지도 모른다.",
-     "en": {"n": "Main Field", "t": "During the Korean War this area served as a provisional US Eighth Army command post and airfield. Maybe that's part of why the campus is so rarely, perfectly flat for Busan."}
+     "en": {
+      "n": "Main Field",
+      "t": "During the Korean War this area served as a provisional US Eighth Army command post and airfield. Maybe that's part of why the campus is so rarely, perfectly flat for Busan."
+     }
     },
     {
-     "at": {"c": [-109.6, 30.8]},
+     "at": {
+      "c": [
+       -109.6,
+       30.8
+      ]
+     },
      "n": "웅비탑",
      "t": "창학 100주년을 맞아 2024년에 세운 14미터 탑. 1924년 보수동의 작은 공업 학교에서 센 숫자다.",
-     "en": {"n": "Woongbi Tower", "t": "A 14 meter tower raised in 2024 for the 100th anniversary of the school's founding, counted from a small technical school in Bosu-dong in 1924."}
+     "en": {
+      "n": "Woongbi Tower",
+      "t": "A 14 meter tower raised in 2024 for the 100th anniversary of the school's founding, counted from a small technical school in Bosu-dong in 1924."
+     }
     }
    ],
    "quiz": {
     "q": "백경탑의 이름은 어디에서 왔을까요?",
-    "o": ["실습선 백경호", "소설 속 흰 고래", "부산 앞바다 섬 이름"],
+    "o": [
+     "실습선 백경호",
+     "소설 속 흰 고래",
+     "부산 앞바다 섬 이름"
+    ],
     "a": 0,
-    "en": {"q": "Where does Baekgyeong Tower get its name?", "o": ["The training ship Baekgyeong", "The white whale in a novel", "An island off Busan"]}
+    "en": {
+     "q": "Where does Baekgyeong Tower get its name?",
+     "o": [
+      "The training ship Baekgyeong",
+      "The white whale in a novel",
+      "An island off Busan"
+     ]
+    }
    },
-   "en": {"n": "A School That Came from the Sea", "intro": "One root of this school is a fisheries school opened in 1941. Follow a history that smells of the sea: a tower named for a whale, flat ground that was once an airfield, and a centennial tower."}
+   "en": {
+    "n": "A School That Came from the Sea",
+    "intro": "One root of this school is a fisheries school opened in 1941. Follow a history that smells of the sea: a tower named for a whale, flat ground that was once an airfield, and a centennial tower."
+   }
   },
   {
    "id": "fossils",
@@ -55,43 +101,83 @@
    "xp": 70,
    "steps": [
     {
-     "at": {"near": "^청운관$"},
+     "at": {
+      "near": "^청운관$"
+     },
      "n": "부경고사우루스",
      "t": "청운관 로비에 학교 이름을 딴 초식공룡 부경고사우루스가 서 있다. 이름에 학교가 들어간 공룡은 흔치 않다. 사진 한 장은 필수.",
-     "en": {"n": "Pukyongosaurus", "t": "In the Cheongun Hall lobby stands Pukyongosaurus, a plant-eating dinosaur named after the university. Not many dinosaurs carry a school's name. A photo is mandatory."}
+     "en": {
+      "n": "Pukyongosaurus",
+      "t": "In the Cheongun Hall lobby stands Pukyongosaurus, a plant-eating dinosaur named after the university. Not many dinosaurs carry a school's name. A photo is mandatory."
+     }
     },
     {
-     "at": {"near": "^청운관$"},
+     "at": {
+      "near": "^청운관$"
+     },
      "n": "실러캔스",
      "t": "같은 건물 박물관에는 실러캔스 박제가 있다. 국내 대학 가운데 수산, 해양 자료를 가장 많이 모은 박물관이라는 자랑도 함께다.",
-     "en": {"n": "Coelacanth", "t": "The museum in the same building keeps a preserved coelacanth. It also claims the largest fisheries and marine collection of any Korean university."}
+     "en": {
+      "n": "Coelacanth",
+      "t": "The museum in the same building keeps a preserved coelacanth. It also claims the largest fisheries and marine collection of any Korean university."
+     }
     },
     {
-     "at": {"area": "^양어장$", "near": "^양어장관리사$"},
+     "at": {
+      "area": "^양어장$",
+      "near": "^양어장관리사$"
+     },
      "n": "양어장",
      "t": "캠퍼스 안에 물고기 키우는 못이 있다. 수산 대학의 뿌리가 지금도 물속에서 헤엄친다.",
-     "en": {"n": "Fish Farm", "t": "There's a fish farming pond right on campus. The fisheries school roots are still swimming around in it."}
+     "en": {
+      "n": "Fish Farm",
+      "t": "There's a fish farming pond right on campus. The fisheries school roots are still swimming around in it."
+     }
     },
     {
-     "at": {"near": "^수산질병관리원$"},
+     "at": {
+      "near": "^수산질병관리원$"
+     },
      "n": "수산질병관리원",
      "t": "말하자면 물고기 병원이다. 아픈 물고기를 살피는 곳이 캠퍼스에 있다는 게 이 학교답다.",
-     "en": {"n": "Fish Disease Center", "t": "A hospital for fish, more or less. Having a place on campus that looks after sick fish is very much this school."}
+     "en": {
+      "n": "Fish Disease Center",
+      "t": "A hospital for fish, more or less. Having a place on campus that looks after sick fish is very much this school."
+     }
     },
     {
-     "at": {"near": "^수조실험동$"},
+     "at": {
+      "near": "^수조실험동$"
+     },
      "n": "수조실험동",
      "t": "커다란 물탱크에서 배 모형을 띄워 시험하는 곳. 바다에 나가기 전 배들이 먼저 여기서 파도를 맞는다.",
-     "en": {"n": "Ship Model Basin", "t": "Ship models are tested in a huge water tank here. Before a ship meets the sea, its model meets the waves in this building."}
+     "en": {
+      "n": "Ship Model Basin",
+      "t": "Ship models are tested in a huge water tank here. Before a ship meets the sea, its model meets the waves in this building."
+     }
     }
    ],
    "quiz": {
     "q": "청운관 로비에 서 있는 공룡의 이름은?",
-    "o": ["부산사우루스", "부경고사우루스", "대연사우루스"],
+    "o": [
+     "부산사우루스",
+     "부경고사우루스",
+     "대연사우루스"
+    ],
     "a": 1,
-    "en": {"q": "What is the dinosaur in the Cheongun Hall lobby called?", "o": ["Busanosaurus", "Pukyongosaurus", "Daeyeonosaurus"]}
+    "en": {
+     "q": "What is the dinosaur in the Cheongun Hall lobby called?",
+     "o": [
+      "Busanosaurus",
+      "Pukyongosaurus",
+      "Daeyeonosaurus"
+     ]
+    }
    },
-   "en": {"n": "Dinosaurs and Fish Expedition", "intro": "PKNU has a dinosaur named after it and a fish called a living fossil. Go meet the campus creatures, all the way to the fish hospital and the fish farm."}
+   "en": {
+    "n": "Dinosaurs and Fish Expedition",
+    "intro": "PKNU has a dinosaur named after it and a fish called a living fossil. Go meet the campus creatures, all the way to the fish hospital and the fish farm."
+   }
   },
   {
    "id": "plaza",
@@ -101,58 +187,250 @@
    "xp": 70,
    "steps": [
     {
-     "at": {"area": "^백경광장$", "spot": "square"},
+     "at": {
+      "area": "^백경광장$",
+      "spot": "square"
+     },
      "n": "백경광장",
      "t": "숲과 찻길이던 자리를 2022년 걷는 광장으로 바꿨다. 길이 200미터, 가운데 바닥에 학교 로고가 있고 보행로 무늬에는 단과대와 학과가 숨어 있다. 내 학과 무늬를 찾아보자.",
-     "en": {"n": "Baekgyeong Plaza", "t": "Woods and a road became a walking plaza in 2022. It runs 200 meters, the school logo sits in the middle of the floor, and the path patterns hide every college and department. Try to find yours."}
+     "en": {
+      "n": "Baekgyeong Plaza",
+      "t": "Woods and a road became a walking plaza in 2022. It runs 200 meters, the school logo sits in the middle of the floor, and the path patterns hide every college and department. Try to find yours."
+     }
     },
     {
-     "at": {"area": "^잔디광장$", "spot": "lawn"},
+     "at": {
+      "area": "^잔디광장$",
+      "spot": "lawn"
+     },
      "n": "잔디광장",
      "t": "가을 학술문화제 때 여기에 유학생 부스가 줄지어 서서 나라별 전통문화를 소개한 적이 있다. 이 학교 축제는 주점보다 볼거리가 많기로 꽤 오래 버텨 왔다.",
-     "en": {"n": "The Lawn", "t": "At an autumn academic and cultural festival, international students lined this lawn with booths showing their home traditions. The school's fall festival has long leaned on things to see rather than drinking tents."}
+     "en": {
+      "n": "The Lawn",
+      "t": "At an autumn academic and cultural festival, international students lined this lawn with booths showing their home traditions. The school's fall festival has long leaned on things to see rather than drinking tents."
+     }
     },
     {
-     "at": {"near": "^대학극장$"},
+     "at": {
+      "near": "^대학극장$"
+     },
      "n": "대학극장",
      "t": "축제 저녁이면 동아리 공연이 이 무대에 오른다. 리허설 소리가 새어 나오면 그날은 축제 주간이다.",
-     "en": {"n": "University Theater", "t": "On festival evenings, club performances take this stage. If you hear rehearsals leaking out, it's festival week."}
+     "en": {
+      "n": "University Theater",
+      "t": "On festival evenings, club performances take this stage. If you hear rehearsals leaking out, it's festival week."
+     }
     },
     {
-     "at": {"near": "^학술정보관$"},
+     "at": {
+      "near": "^학술정보관$"
+     },
      "n": "학술정보관",
      "t": "24시간 열람실 이름이 미래로다. 교훈이 미래를 우리 손으로라서, 밤새는 사람들도 미래로 가는 중이라고 우긴다.",
-     "en": {"n": "Academic Information Hall", "t": "The 24 hour reading room is called Miraero, Toward the Future. The motto is The Future in Our Own Hands, so all nighters insist they're on their way to the future."}
+     "en": {
+      "n": "Academic Information Hall",
+      "t": "The 24 hour reading room is called Miraero, Toward the Future. The motto is The Future in Our Own Hands, so all nighters insist they're on their way to the future."
+     }
     },
     {
-     "at": {"spot": "alley", "poi": "^경성대 문화골목$"},
+     "at": {
+      "spot": "alley",
+      "poi": "^경성대 문화골목$"
+     },
      "n": "대학가 문화골목",
      "t": "정문 건너편은 이웃 학교와 함께 쓰는 대학가다. 지하철역 이름에도 두 학교가 나란히 들어 있다.",
-     "en": {"n": "College Street Alley", "t": "Across from the main gate are student streets shared with the neighboring university. Even the subway station carries both schools' names side by side."}
+     "en": {
+      "n": "College Street Alley",
+      "t": "Across from the main gate are student streets shared with the neighboring university. Even the subway station carries both schools' names side by side."
+     }
     }
    ],
    "quiz": {
     "q": "학술정보관 24시간 열람실의 이름은?",
-    "o": ["미래로", "백경실", "광안실"],
+    "o": [
+     "미래로",
+     "백경실",
+     "광안실"
+    ],
     "a": 0,
-    "en": {"q": "What is the 24 hour reading room in the Academic Information Hall called?", "o": ["Miraero", "Baekgyeong Room", "Gwangan Room"]}
+    "en": {
+     "q": "What is the 24 hour reading room in the Academic Information Hall called?",
+     "o": [
+      "Miraero",
+      "Baekgyeong Room",
+      "Gwangan Room"
+     ]
+    }
    },
-   "en": {"n": "From Baekgyeong Plaza to Miraero", "intro": "In 2022 a road through campus became a walking plaza. Spend a day walking from the cherry blossom plaza to the festival lawn, the theater, the all night reading room, and the alley across from the main gate."}
+   "en": {
+    "n": "From Baekgyeong Plaza to Miraero",
+    "intro": "In 2022 a road through campus became a walking plaza. Spend a day walking from the cherry blossom plaza to the festival lawn, the theater, the all night reading room, and the alley across from the main gate."
+   }
   }
  ],
  "finds": [
-  {"id": "whaletail", "icon": "🐋", "n": "백경이 꼬리 장식", "d": "향유고래 마스코트 백경이의 꼬리를 본뜬 작은 장식. 이름은 소설 모비 딕의 흰 고래에서 왔다.", "at": {"c": [-233.7, 155]}, "en": {"n": "Baekgyeongi tail charm", "d": "A little charm shaped like the tail of Baekgyeongi, the sperm whale mascot named after the white whale in Moby Dick."}},
-  {"id": "gullfeather", "icon": "🪶", "n": "뿌공이 깃털", "d": "부산 갈매기를 본뜬 마스코트 뿌공이가 떨어뜨리고 간 깃털.", "at": {"spot": "gate"}, "en": {"n": "Ppugongi feather", "d": "A feather dropped by Ppugongi, the mascot modeled on Busan's seagulls."}},
-  {"id": "coelacanth", "icon": "🐟", "n": "실러캔스 비늘", "d": "청운관 박물관의 실러캔스를 보고 만든 기념 비늘. 진짜는 유리 너머에 있다.", "at": {"near": "^청운관$"}, "en": {"n": "Coelacanth scale", "d": "A souvenir scale inspired by the coelacanth in the Cheongun Hall museum. The real one stays behind glass."}},
-  {"id": "dinoprint", "icon": "🦖", "n": "부경고사우루스 발자국", "d": "학교 이름을 딴 공룡의 발자국 스티커. 노트에 붙이면 왠지 든든하다.", "at": {"near": "^자연과학1관$"}, "en": {"n": "Pukyongosaurus footprint", "d": "A sticker of the footprint of the dinosaur named after the school. Oddly reassuring on a notebook."}},
-  {"id": "gayaanchor", "icon": "⚓", "n": "가야호 닻 키링", "d": "실습선 가야호를 기념하는 닻 모양 키링. 멀미약은 따로 챙기자.", "at": {"near": "^선박공작실$"}, "en": {"n": "Gaya anchor keyring", "d": "An anchor keyring for the training ship Gaya. Pack your own seasickness pills."}},
-  {"id": "fishfood", "icon": "🫘", "n": "물고기 밥 한 줌", "d": "양어장 물고기들의 식사. 저보다 규칙적으로 먹는다는 소문이 있다.", "at": {"area": "^양어장$"}, "en": {"n": "Handful of fish food", "d": "Lunch for the fish farm residents. Rumor says they eat on a stricter schedule than students."}},
-  {"id": "miraeroseat", "icon": "🎫", "n": "미래로 좌석표", "d": "24시간 열람실 미래로의 좌석표. 시험 기간엔 금처럼 귀하다.", "at": {"near": "^학술정보관$"}, "en": {"n": "Miraero seat ticket", "d": "A seat ticket for the 24 hour Miraero reading room. Worth its weight in gold during exams."}},
-  {"id": "blossom", "icon": "🌸", "n": "백경광장 벚꽃잎", "d": "봄이면 백경광장에서 벚꽃 행사가 열린다. 바닥 학과 무늬 위로 떨어진 꽃잎 하나.", "at": {"area": "^백경광장$"}, "en": {"n": "Plaza cherry petal", "d": "Each spring Baekgyeong Plaza hosts a cherry blossom event. One petal landed on a department pattern."}},
-  {"id": "fishcake", "icon": "🍢", "n": "축제 어묵 꼬치", "d": "학술문화제 때 학과 부스에서 나눠 준 어묵. 부산 축제엔 역시 어묵이다.", "at": {"area": "^잔디광장$"}, "en": {"n": "Festival fish cake skewer", "d": "Fish cake handed out at a department booth during the fall festival. In Busan, a festival needs fish cake."}},
-  {"id": "woongbimini", "icon": "🗼", "n": "웅비탑 미니어처", "d": "2024년 창학 100주년 탑을 손바닥만 하게 줄인 모형.", "at": {"c": [-109.6, 30.8]}, "en": {"n": "Woongbi Tower miniature", "d": "A palm sized model of the 2024 centennial tower."}},
-  {"id": "runway", "icon": "✈️", "n": "옛 활주로 표지", "d": "한국전쟁 때 이 평지가 비행장이었다는 이야기를 담은 작은 표지판.", "at": {"area": "^대운동장$"}, "en": {"n": "Old runway marker", "d": "A small sign recalling that this flat ground served as an airfield during the Korean War."}},
-  {"id": "shell", "icon": "🐚", "n": "광안리 조개껍데기", "d": "기숙사에서 광안리까지 저녁 산책을 다녀온 누군가의 주머니에서 나왔다.", "at": {"near": "^부산행복기숙사$"}, "en": {"n": "Gwangalli seashell", "d": "It fell out of the pocket of someone back from an evening walk from the dorm to Gwangalli Beach."}}
+  {
+   "id": "whaletail",
+   "icon": "🐋",
+   "n": "백경이 꼬리 장식",
+   "d": "향유고래 마스코트 백경이의 꼬리를 본뜬 작은 장식. 이름은 소설 모비 딕의 흰 고래에서 왔다.",
+   "at": {
+    "c": [
+     -233.7,
+     155
+    ]
+   },
+   "en": {
+    "n": "Baekgyeongi tail charm",
+    "d": "A little charm shaped like the tail of Baekgyeongi, the sperm whale mascot named after the white whale in Moby Dick."
+   }
+  },
+  {
+   "id": "gullfeather",
+   "icon": "🪶",
+   "n": "뿌공이 깃털",
+   "d": "부산 갈매기를 본뜬 마스코트 뿌공이가 떨어뜨리고 간 깃털.",
+   "at": {
+    "spot": "gate"
+   },
+   "en": {
+    "n": "Ppugongi feather",
+    "d": "A feather dropped by Ppugongi, the mascot modeled on Busan's seagulls."
+   }
+  },
+  {
+   "id": "coelacanth",
+   "icon": "🐟",
+   "n": "실러캔스 비늘",
+   "d": "청운관 박물관의 실러캔스를 보고 만든 기념 비늘. 진짜는 유리 너머에 있다.",
+   "at": {
+    "near": "^청운관$"
+   },
+   "en": {
+    "n": "Coelacanth scale",
+    "d": "A souvenir scale inspired by the coelacanth in the Cheongun Hall museum. The real one stays behind glass."
+   }
+  },
+  {
+   "id": "dinoprint",
+   "icon": "🦖",
+   "n": "부경고사우루스 발자국",
+   "d": "학교 이름을 딴 공룡의 발자국 스티커. 노트에 붙이면 왠지 든든하다.",
+   "at": {
+    "near": "^자연과학1관$"
+   },
+   "en": {
+    "n": "Pukyongosaurus footprint",
+    "d": "A sticker of the footprint of the dinosaur named after the school. Oddly reassuring on a notebook."
+   }
+  },
+  {
+   "id": "gayaanchor",
+   "icon": "⚓",
+   "n": "가야호 닻 키링",
+   "d": "실습선 가야호를 기념하는 닻 모양 키링. 멀미약은 따로 챙기자.",
+   "at": {
+    "near": "^선박공작실$"
+   },
+   "en": {
+    "n": "Gaya anchor keyring",
+    "d": "An anchor keyring for the training ship Gaya. Pack your own seasickness pills."
+   }
+  },
+  {
+   "id": "fishfood",
+   "icon": "🫘",
+   "n": "물고기 밥 한 줌",
+   "d": "양어장 물고기들의 식사. 저보다 규칙적으로 먹는다는 소문이 있다.",
+   "at": {
+    "area": "^양어장$"
+   },
+   "en": {
+    "n": "Handful of fish food",
+    "d": "Lunch for the fish farm residents. Rumor says they eat on a stricter schedule than students."
+   }
+  },
+  {
+   "id": "miraeroseat",
+   "icon": "🎫",
+   "n": "미래로 좌석표",
+   "d": "24시간 열람실 미래로의 좌석표. 시험 기간엔 금처럼 귀하다.",
+   "at": {
+    "near": "^학술정보관$"
+   },
+   "en": {
+    "n": "Miraero seat ticket",
+    "d": "A seat ticket for the 24 hour Miraero reading room. Worth its weight in gold during exams."
+   }
+  },
+  {
+   "id": "blossom",
+   "icon": "🌸",
+   "n": "백경광장 벚꽃잎",
+   "d": "봄이면 백경광장에서 벚꽃 행사가 열린다. 바닥 학과 무늬 위로 떨어진 꽃잎 하나.",
+   "at": {
+    "area": "^백경광장$"
+   },
+   "en": {
+    "n": "Plaza cherry petal",
+    "d": "Each spring Baekgyeong Plaza hosts a cherry blossom event. One petal landed on a department pattern."
+   }
+  },
+  {
+   "id": "fishcake",
+   "icon": "🍢",
+   "n": "축제 어묵 꼬치",
+   "d": "학술문화제 때 학과 부스에서 나눠 준 어묵. 부산 축제엔 역시 어묵이다.",
+   "at": {
+    "area": "^잔디광장$"
+   },
+   "en": {
+    "n": "Festival fish cake skewer",
+    "d": "Fish cake handed out at a department booth during the fall festival. In Busan, a festival needs fish cake."
+   }
+  },
+  {
+   "id": "woongbimini",
+   "icon": "🗼",
+   "n": "웅비탑 미니어처",
+   "d": "2024년 창학 100주년 탑을 손바닥만 하게 줄인 모형.",
+   "at": {
+    "c": [
+     -109.6,
+     30.8
+    ]
+   },
+   "en": {
+    "n": "Woongbi Tower miniature",
+    "d": "A palm sized model of the 2024 centennial tower."
+   }
+  },
+  {
+   "id": "runway",
+   "icon": "✈️",
+   "n": "옛 활주로 표지",
+   "d": "한국전쟁 때 이 평지가 비행장이었다는 이야기를 담은 작은 표지판.",
+   "at": {
+    "area": "^대운동장$"
+   },
+   "en": {
+    "n": "Old runway marker",
+    "d": "A small sign recalling that this flat ground served as an airfield during the Korean War."
+   }
+  },
+  {
+   "id": "shell",
+   "icon": "🐚",
+   "n": "광안리 조개껍데기",
+   "d": "기숙사에서 광안리까지 저녁 산책을 다녀온 누군가의 주머니에서 나왔다.",
+   "at": {
+    "near": "^부산행복기숙사$"
+   },
+   "en": {
+    "n": "Gwangalli seashell",
+    "d": "It fell out of the pocket of someone back from an evening walk from the dorm to Gwangalli Beach."
+   }
+  }
  ],
  "folks": [
   {
@@ -290,5 +568,20 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  null,
+  {
+   "n": "야구 동아리 모비딕",
+   "d": "KUSF 클럽챔피언십에 나가는 야구 동아리. 천막 앞에서 캐치볼 한 번 해 보라고 글러브를 건넨다.",
+   "en": {
+    "n": "Moby Dick baseball club",
+    "d": "A baseball club that plays in the KUSF Club Championship. They hand you a glove at the tent and ask for a game of catch."
+   }
+  },
+  null,
+  null,
+  null,
+  null
  ]
 }
