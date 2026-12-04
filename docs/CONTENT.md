@@ -27,3 +27,11 @@
 - 경성대부경대역, 경성대 문화골목, 양어장, 수조실험동, 수산질병관리원, 선박공작실: OpenStreetMap 이름
 - 동아리: https://www.pknu.ac.kr/main/53?action=view&no=537825
 - 행사: 핑크캠퍼스 벚꽃 축제(백경광장, 2014년부터 해마다) https://dhnews.co.kr/news/view/1065597636409821 , 5월 말 대동제 https://www.asiae.co.kr/en/article/2025052813050777306
+
+## 다듬기 출처 (2026-12-04)
+
+| 내용 | 출처 |
+| --- | --- |
+| 학생 23,126명, 10개 단과대학 90개 전공, 두 캠퍼스 673,899㎡, 캠퍼스 사이 약 4km와 무료 셔틀 10~15분, 박물관 전시품 2,278점과 국내 두 점뿐인 실러캔스, 부경고사우루스(약 1억 4천만 년 전 초식공룡) 복원 | 영어 위키백과 「Pukyong National University」 https://en.wikipedia.org/wiki/Pukyong_National_University (2026-12-04 확인) |
+
+lore.json에 더한 near 대사 12개와 talk 4개는 지어낸 분위기 문장이다. 건물 이름은 campus.json(OpenStreetMap)을 따랐다.

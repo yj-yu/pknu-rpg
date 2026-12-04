@@ -56,6 +56,22 @@
   {
    "t": "중앙도서관 24시간 열람실 이름이 '미래로'래요. 밤새는 사람들의 집이죠.",
    "en": "The library's 24-hour reading room is called Miraero. Home for all-nighters."
+  },
+  {
+   "t": "2호선 경성대부경대역에서 내리면 바로예요. 역 이름에 학교 이름이 둘이나 들어 있어요.",
+   "en": "Get off at Kyungsung Univ. Pukyong Natl Univ. Station on Line 2 and you're here. The station name holds two schools."
+  },
+  {
+   "t": "광안대교에 불 켜지는 시간에 맞춰 해변을 걸으면 시험 걱정이 잠깐 사라져요.",
+   "en": "Time a beach walk for when Gwangandaegyo lights up and exam worries vanish for a moment."
+  },
+  {
+   "t": "부산은 겨울에도 눈 구경이 어려워요. 눈 오는 날엔 캠퍼스가 축제 분위기예요.",
+   "en": "Snow is rare in Busan even in winter. When it does fall, campus feels like a festival."
+  },
+  {
+   "t": "용당 가는 셔틀이 10분 남짓이라 두 캠퍼스를 하루에 오가는 날도 많아요.",
+   "en": "The shuttle to Yongdang takes just over ten minutes, so some days I go back and forth twice."
   }
  ],
  "near": [
@@ -98,6 +114,66 @@
    "rx": "대학본부",
    "t": "대학본부 앞은 평지라서 서류 들고 뛰어도 덜 힘들어요.",
    "en": "In front of the administration building it's flat, so running with paperwork is easier."
+  },
+  {
+   "rx": "장영실관",
+   "t": "장영실관 실험실에선 납땜 냄새가 복도까지 나와요. 오늘도 누군가 회로를 고치는 중이에요.",
+   "en": "The smell of solder drifts into the hall at Jang Yeong-sil Hall. Someone's fixing a circuit again."
+  },
+  {
+   "rx": "동원장보고관",
+   "t": "동원장보고관 앞에선 원양 실습 다녀온 얘기가 자주 들려요. 바다 이야기는 늘 길어요.",
+   "en": "Outside Dongwon Jangbogo Hall you hear stories from the latest ocean voyage. Sea stories always run long."
+  },
+  {
+   "rx": "환경해양관|해양공동연구관",
+   "t": "해양 연구동 복도엔 바닷물 샘플 병이 줄지어 있어요. 라벨마다 다른 바다예요.",
+   "en": "The marine research halls are lined with seawater sample bottles. Every label is a different sea."
+  },
+  {
+   "rx": "수산질병관리원",
+   "t": "수산질병관리원은 물고기 병원 같은 곳이래요. 물고기도 건강 검진을 받아요.",
+   "en": "The aquatic disease center is like a hospital for fish. Fish get checkups too."
+  },
+  {
+   "rx": "야외관측소",
+   "t": "야외관측소 장비가 바람을 재고 있어요. 바닷가 날씨는 하루에도 몇 번씩 바뀌거든요.",
+   "en": "The outdoor station measures the wind. Seaside weather changes several times a day."
+  },
+  {
+   "rx": "인문사회경영관",
+   "t": "인문사회경영관 엘리베이터는 수업 5분 전에 제일 붐벼요. 계단이 더 빠를 때도 있어요.",
+   "en": "The humanities and business building elevator is busiest five minutes before class. The stairs are sometimes faster."
+  },
+  {
+   "rx": "디자인관",
+   "t": "디자인관은 마감 주간이 되면 새벽까지 불이 켜져 있어요. 모니터 불빛이 창마다 파래요.",
+   "en": "During deadline week the design building stays lit until dawn. Every window glows monitor blue."
+  },
+  {
+   "rx": "웅비관|충무관|나래관",
+   "t": "강의동 사이를 걸으면 바다 쪽에서 짠 바람이 불어와요. 졸음이 조금 깨요.",
+   "en": "Walking between lecture halls, a salty breeze blows in from the sea. It wakes me up a little."
+  },
+  {
+   "rx": "대운동장",
+   "t": "평지 캠퍼스라 대운동장 트랙 돌기도 편해요. 부산에서 이런 평지는 보물이에요.",
+   "en": "On a flat campus, laps around the main track are easy. In Busan, flat ground is treasure."
+  },
+  {
+   "rx": "제1누리생활관|제2누리생활관",
+   "t": "생활관 창문을 열면 바다 냄새가 살짝 들어와요. 그게 아침 알람이에요.",
+   "en": "Open the dorm window and a hint of sea air drifts in. That's my morning alarm."
+  },
+  {
+   "rx": "학생회관 \\(2027년 1월 예정\\)",
+   "t": "새 학생회관 공사가 한창이에요. 다 지으면 동아리방부터 구경 가 보려고요.",
+   "en": "The new student center is under construction. When it's done, I'll check out the club rooms first."
+  },
+  {
+   "rx": "재한국 국제연합 기념공원|유엔조각공원|평화공원",
+   "t": "이 근처에선 다들 걸음이 느려지고 말소리도 작아져요.",
+   "en": "Around here, everyone walks a little slower and speaks a little softer."
   }
  ],
  "seasons": [
