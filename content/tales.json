@@ -282,8 +282,10 @@
    },
    "en": {
     "n": "Baekgyeongi tail charm",
-    "d": "A little charm shaped like the tail of Baekgyeongi, the sperm whale mascot named after the white whale in Moby Dick."
-   }
+    "d": "A little charm shaped like the tail of Baekgyeongi, the sperm whale mascot named after the white whale in Moby Dick.",
+    "h": "Where a friend who looks like a white whale took a rest"
+   },
+   "h": "흰 고래를 닮은 친구가 쉬다 간 자리"
   },
   {
    "id": "gullfeather",
@@ -295,8 +297,10 @@
    },
    "en": {
     "n": "Ppugongi feather",
-    "d": "A feather dropped by Ppugongi, the mascot modeled on Busan's seagulls."
-   }
+    "d": "A feather dropped by Ppugongi, the mascot modeled on Busan's seagulls.",
+    "h": "The entrance where a Busan gull greets people"
+   },
+   "h": "부산 갈매기가 사람들을 맞는 입구"
   },
   {
    "id": "coelacanth",
@@ -308,8 +312,10 @@
    },
    "en": {
     "n": "Coelacanth scale",
-    "d": "A souvenir scale inspired by the coelacanth in the Cheongun Hall museum. The real one stays behind glass."
-   }
+    "d": "A souvenir scale inspired by the coelacanth in the Cheongun Hall museum. The real one stays behind glass.",
+    "h": "Where a living fossil waits behind glass"
+   },
+   "h": "살아 있는 화석이 유리 너머에 있는 곳"
   },
   {
    "id": "dinoprint",
@@ -321,8 +327,10 @@
    },
    "en": {
     "n": "Pukyongosaurus footprint",
-    "d": "A sticker of the footprint of the dinosaur named after the school. Oddly reassuring on a notebook."
-   }
+    "d": "A sticker of the footprint of the dinosaur named after the school. Oddly reassuring on a notebook.",
+    "h": "Beside the first natural science building"
+   },
+   "h": "자연을 공부하는 첫 번째 건물 곁"
   },
   {
    "id": "gayaanchor",
@@ -334,8 +342,10 @@
    },
    "en": {
     "n": "Gaya anchor keyring",
-    "d": "An anchor keyring for the training ship Gaya. Pack your own seasickness pills."
-   }
+    "d": "An anchor keyring for the training ship Gaya. Pack your own seasickness pills.",
+    "h": "Next to the workshop where ships are built and fixed"
+   },
+   "h": "배를 만들고 고치는 작업장 옆"
   },
   {
    "id": "fishfood",
@@ -347,8 +357,10 @@
    },
    "en": {
     "n": "Handful of fish food",
-    "d": "Lunch for the fish farm residents. Rumor says they eat on a stricter schedule than students."
-   }
+    "d": "Lunch for the fish farm residents. Rumor says they eat on a stricter schedule than students.",
+    "h": "A fish pond inside the campus"
+   },
+   "h": "물고기가 사는 캠퍼스 안 못"
   },
   {
    "id": "miraeroseat",
@@ -360,8 +372,10 @@
    },
    "en": {
     "n": "Miraero seat ticket",
-    "d": "A seat ticket for the 24 hour Miraero reading room. Worth its weight in gold during exams."
-   }
+    "d": "A seat ticket for the 24 hour Miraero reading room. Worth its weight in gold during exams.",
+    "h": "The big house of books that stays lit all night"
+   },
+   "h": "밤새 불 켜진 큰 책의 집"
   },
   {
    "id": "blossom",
@@ -373,8 +387,10 @@
    },
    "en": {
     "n": "Plaza cherry petal",
-    "d": "Each spring Baekgyeong Plaza hosts a cherry blossom event. One petal landed on a department pattern."
-   }
+    "d": "Each spring Baekgyeong Plaza hosts a cherry blossom event. One petal landed on a department pattern.",
+    "h": "On the patterned floor of a 200-meter plaza"
+   },
+   "h": "200미터 무늬 바닥 광장 위"
   },
   {
    "id": "fishcake",
@@ -386,8 +402,10 @@
    },
    "en": {
     "n": "Festival fish cake skewer",
-    "d": "Fish cake handed out at a department booth during the fall festival. In Busan, a festival needs fish cake."
-   }
+    "d": "Fish cake handed out at a department booth during the fall festival. In Busan, a festival needs fish cake.",
+    "h": "The grassy plaza where festival booths go up"
+   },
+   "h": "축제 부스가 서는 풀밭 광장"
   },
   {
    "id": "woongbimini",
@@ -402,8 +420,10 @@
    },
    "en": {
     "n": "Woongbi Tower miniature",
-    "d": "A palm sized model of the 2024 centennial tower."
-   }
+    "d": "A palm sized model of the 2024 centennial tower.",
+    "h": "Near the tower marking a hundred years since founding"
+   },
+   "h": "창학 100년을 기념한 탑 근처"
   },
   {
    "id": "runway",
@@ -415,8 +435,10 @@
    },
    "en": {
     "n": "Old runway marker",
-    "d": "A small sign recalling that this flat ground served as an airfield during the Korean War."
-   }
+    "d": "A small sign recalling that this flat ground served as an airfield during the Korean War.",
+    "h": "A broad flat field that was once an airfield"
+   },
+   "h": "옛날 비행장이던 넓은 평지"
   },
   {
    "id": "shell",
@@ -428,8 +450,10 @@
    },
    "en": {
     "n": "Gwangalli seashell",
-    "d": "It fell out of the pocket of someone back from an evening walk from the dorm to Gwangalli Beach."
-   }
+    "d": "It fell out of the pocket of someone back from an evening walk from the dorm to Gwangalli Beach.",
+    "h": "Home of the people who stroll to the beach"
+   },
+   "h": "바다 산책 다녀온 사람들이 사는 집"
   }
  ],
  "folks": [
@@ -457,8 +481,16 @@
      "This used to be woods and a road. In 2022 it became a 200-meter walking plaza.",
      "The school logo is in the middle, and the colleges and departments are hidden in the paving patterns.",
      "There's a cherry blossom event in spring. Pick up a petal that fell on the patterns."
+    ],
+    "after": [
+     "Did you make it to the college street? I love how the end of the plaza runs right into the neighborhood.",
+     "Come back for Pink Campus in spring. Department booths line both sides of the plaza under the blossoms."
     ]
-   }
+   },
+   "after": [
+    "대학가 골목까지 다녀왔어요? 광장 끝이 바로 동네랑 이어져서 좋아요.",
+    "봄 핑크캠퍼스 때 다시 와요. 벚꽃 아래 학과 부스가 광장 양쪽으로 쭉 서요."
+   ]
   },
   {
    "id": "baekgyeongsuit",
@@ -484,8 +516,16 @@
      "At one autumn festival, international students lined this lawn with booths introducing their home cultures.",
      "Our festival has lots to see. One lap in this suit feels like a trip around the world.",
      "A department booth was handing out fish cake skewers and there's one left. Busan festivals need fish cake."
+    ],
+    "after": [
+     "You did the whole loop! The steps by the campus theater are where I sneak a rest during festivals.",
+     "In the costume, standing in the plaza feels like swimming through a crowd. Must be the whale in me."
     ]
-   }
+   },
+   "after": [
+    "한 바퀴 다 돌았네! 대학극장 앞 계단은 축제 때 내가 몰래 쉬는 자리야.",
+    "탈 쓰고 광장에 서면 사람들 사이를 헤엄치는 기분이야. 고래라서 그런가 봐."
+   ]
   },
   {
    "id": "miraero",
@@ -537,8 +577,16 @@
      "One of this school's roots is a fisheries school from 1941. That root still swims here.",
      "These fish eat more regularly than I do. I skip meals a lot during exams.",
      "I left a handful of fish food out. There's also a route to the fish clinic and the dinosaur in Cheongun Hall."
+    ],
+    "after": [
+     "Saw the dinosaur and the coelacanth? Both are far older guests than our fish.",
+     "In summer the tank building stays lit late into the night. Thanks to the fish, we never get a break."
     ]
-   }
+   },
+   "after": [
+    "공룡이랑 실러캔스 다 보고 왔어요? 둘 다 우리 물고기들보다 훨씬 오래된 손님이에요.",
+    "여름엔 수조동 불이 밤늦게까지 켜져 있어요. 물고기들 덕분에 우리한텐 방학이 없어요."
+   ]
   },
   {
    "id": "runwaywalker",
@@ -565,8 +613,16 @@
      "During the Korean War this area served as a temporary Eighth Army headquarters and an airfield.",
      "Maybe that's why it's level. There's no better place for a walk.",
      "There should be a little sign about the old runway nearby. Follow the story of the school that came from the sea, too."
+    ],
+    "after": [
+     "Made it to Woongbi Tower? It went up for the 100th founding anniversary, so it still shines.",
+     "Come at dawn. When fog lies low over the field, it really does look like a runway."
     ]
-   }
+   },
+   "after": [
+    "웅비탑까지 갔다 왔어요? 창학 100주년에 세운 거라 아직 반짝반짝하지요.",
+    "새벽에 와 봐요. 운동장에 안개가 낮게 깔리면 정말 활주로처럼 보여요."
+   ]
   }
  ],
  "clubs": [

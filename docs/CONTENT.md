@@ -26,3 +26,4 @@
 - 가을 부경학술문화제(잔디광장, 대학극장, 유학생 부스, 주점 위주가 아닌 축제): 대학저널 https://dhnews.co.kr/news/view/179520175362740
 - 경성대부경대역, 경성대 문화골목, 양어장, 수조실험동, 수산질병관리원, 선박공작실: OpenStreetMap 이름
 - 동아리: https://www.pknu.ac.kr/main/53?action=view&no=537825
+- 행사: 핑크캠퍼스 벚꽃 축제(백경광장, 2014년부터 해마다) https://dhnews.co.kr/news/view/1065597636409821 , 5월 말 대동제 https://www.asiae.co.kr/en/article/2025052813050777306

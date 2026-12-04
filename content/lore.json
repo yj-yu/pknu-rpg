@@ -144,8 +144,8 @@
    "hintEn": "Head to the University Theater for a show",
    "rx": "대학극장",
    "xp": 60,
-   "say": "축제 주간에는 평지 캠퍼스라 무대 소리가 끝까지 들려요.",
-   "sayEn": "During festival week the campus is so flat the stage carries all the way across."
+   "say": "5월 말 대동제엔 평지 캠퍼스라 무대 소리가 정문까지 막힘없이 와요.",
+   "sayEn": "At the late-May Daedongje, the flat campus lets the stage sound roll all the way to the main gate."
   },
   {
    "id": "final",
@@ -225,6 +225,87 @@
    "xp": 50,
    "say": "겨울 바닷바람은 기숙사 창문을 꼭 한 번씩 흔들어요.",
    "sayEn": "The winter sea wind always rattles the dorm windows."
+  },
+  {
+   "id": "pink",
+   "months": [
+    3,
+    4
+   ],
+   "icon": "🌸",
+   "t": "핑크캠퍼스 벚꽃 축제",
+   "en": "Pink Campus cherry blossom festival",
+   "hint": "벚꽃 핀 백경광장을 지나 대학본부까지 걷기",
+   "hintEn": "Walk Baekgyeong Plaza under the blossoms to the main office",
+   "rx": "^대학본부$",
+   "xp": 60,
+   "say": "핑크캠퍼스라고 백경광장 양옆에 학과 부스가 쭉 서요. 동네 분들도 꽃 보러 와요.",
+   "sayEn": "For Pink Campus, department booths line both sides of Baekgyeong Plaza. Neighbors come for the blossoms too."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "오늘은 백경광장 바닥에서 내 학과 무늬를 한 번에 찾는다.",
+    "en": "Today you spot your department's pattern in the Baekgyeong Plaza paving on the first try."
+   },
+   {
+    "t": "평지 캠퍼스답게 걸음이 가볍다. 오늘은 지각할 핑계가 없다.",
+    "en": "It's a flat campus, so your steps are light. No excuse for being late today."
+   },
+   {
+    "t": "미래로 열람실 좌석 운이 좋다. 앉자마자 집중이 된다.",
+    "en": "Lucky with seats at the Miraero reading room. Focus kicks in the moment you sit."
+   },
+   {
+    "t": "용당 가는 셔틀을 문 닫히기 직전에 탄다.",
+    "en": "You catch the shuttle to Yongdang just before the doors close."
+   },
+   {
+    "t": "저녁에 광안리 바다를 보러 가면 바람이 순하다.",
+    "en": "If you go see the sea at Gwangalli tonight, the wind will be gentle."
+   },
+   {
+    "t": "양어장 물고기들이 오늘따라 반갑게 몰려든다.",
+    "en": "The fish in the campus pond crowd over to greet you today."
+   }
+  ],
+  "items": [
+   {
+    "i": "🐋",
+    "n": "백경이 인형",
+    "en": {
+     "n": "Baekgyeong whale plush"
+    }
+   },
+   {
+    "i": "🐟",
+    "n": "실러캔스 엽서",
+    "en": {
+     "n": "Coelacanth postcard"
+    }
+   },
+   {
+    "i": "🍢",
+    "n": "어묵 꼬치",
+    "en": {
+     "n": "Fish cake skewer"
+    }
+   },
+   {
+    "i": "🐚",
+    "n": "광안리 조개껍데기",
+    "en": {
+     "n": "Seashell from Gwangalli"
+    }
+   },
+   {
+    "i": "🎟️",
+    "n": "미래로 좌석표",
+    "en": {
+     "n": "Miraero reading room seat ticket"
+    }
+   }
+  ]
+ }
 }
