@@ -153,5 +153,142 @@
   {"id": "woongbimini", "icon": "🗼", "n": "웅비탑 미니어처", "d": "2024년 창학 100주년 탑을 손바닥만 하게 줄인 모형.", "at": {"c": [-109.6, 30.8]}, "en": {"n": "Woongbi Tower miniature", "d": "A palm sized model of the 2024 centennial tower."}},
   {"id": "runway", "icon": "✈️", "n": "옛 활주로 표지", "d": "한국전쟁 때 이 평지가 비행장이었다는 이야기를 담은 작은 표지판.", "at": {"area": "^대운동장$"}, "en": {"n": "Old runway marker", "d": "A small sign recalling that this flat ground served as an airfield during the Korean War."}},
   {"id": "shell", "icon": "🐚", "n": "광안리 조개껍데기", "d": "기숙사에서 광안리까지 저녁 산책을 다녀온 누군가의 주머니에서 나왔다.", "at": {"near": "^부산행복기숙사$"}, "en": {"n": "Gwangalli seashell", "d": "It fell out of the pocket of someone back from an evening walk from the dorm to Gwangalli Beach."}}
+ ],
+ "folks": [
+  {
+   "id": "plazawalker",
+   "icon": "🌸",
+   "n": "백경광장 무늬 찾는 2학년",
+   "role": "광장 바닥에서 자기 학과 무늬를 찾는 학생",
+   "at": {
+    "area": "^백경광장$"
+   },
+   "trail": "plaza",
+   "find": "blossom",
+   "lines": [
+    "잠깐만요, 제 학과 무늬가 이 근처 어딘가 있거든요.",
+    "여기가 원래 숲이랑 찻길이었대요. 2022년에 걷는 광장이 됐어요. 길이가 200미터예요.",
+    "가운데 바닥엔 학교 로고가 있고, 보행로 무늬에 단과대랑 학과가 숨어 있어요.",
+    "봄엔 벚꽃 행사도 해요. 무늬 위에 떨어진 꽃잎 하나 주워 가세요."
+   ],
+   "en": {
+    "n": "Baekgyeong Plaza pattern hunter",
+    "role": "A sophomore searching the plaza floor for their department's pattern",
+    "lines": [
+     "Hang on, my department's pattern is somewhere around here.",
+     "This used to be woods and a road. In 2022 it became a 200-meter walking plaza.",
+     "The school logo is in the middle, and the colleges and departments are hidden in the paving patterns.",
+     "There's a cherry blossom event in spring. Pick up a petal that fell on the patterns."
+    ]
+   }
+  },
+  {
+   "id": "baekgyeongsuit",
+   "icon": "🐋",
+   "n": "백경이 인형탈 응원단",
+   "role": "학술문화제 날 향유고래 탈을 쓰고 부스를 도는 응원단원",
+   "at": {
+    "area": "^잔디광장$"
+   },
+   "trail": "plaza",
+   "find": "fishcake",
+   "lines": [
+    "안녕! 나 백경이, 향유고래야. 이름은 소설 모비 딕의 흰 고래에서 왔어.",
+    "가을 학술문화제 땐 여기 유학생 부스가 줄지어 서서 나라별 전통문화를 소개한 적이 있어.",
+    "우리 축제는 볼거리가 많아. 탈 쓰고 한 바퀴 돌면 세계 여행한 기분이야.",
+    "학과 부스에서 어묵 꼬치를 나눠 줬는데 하나 남았더라. 부산 축제엔 역시 어묵이지."
+   ],
+   "en": {
+    "n": "Baekgyeong mascot cheerleader",
+    "role": "A cheer squad member in a sperm-whale suit touring the festival booths",
+    "lines": [
+     "Hi! I'm Baekgyeong, a sperm whale. My name comes from the white whale in Moby-Dick.",
+     "At one autumn festival, international students lined this lawn with booths introducing their home cultures.",
+     "Our festival has lots to see. One lap in this suit feels like a trip around the world.",
+     "A department booth was handing out fish cake skewers and there's one left. Busan festivals need fish cake."
+    ]
+   }
+  },
+  {
+   "id": "miraero",
+   "icon": "🌙",
+   "n": "미래로 열람실 단골",
+   "role": "24시간 열람실에서 밤을 새우는 4학년",
+   "at": {
+    "near": "^학술정보관$"
+   },
+   "find": "miraeroseat",
+   "lines": [
+    "24시간 열람실 이름이 미래로예요. 교훈이 '미래를 우리 손으로'거든요.",
+    "그래서 밤새는 우리도 미래로 가는 중이라고 우겨요. 반은 진심이에요.",
+    "시험 기간엔 좌석표가 금처럼 귀해요. 아침에 늦으면 자리가 없어요.",
+    "누가 좌석표 하나 흘리고 갔던데, 잘 쓰세요."
+   ],
+   "en": {
+    "n": "Miraero reading room regular",
+    "role": "A senior who pulls all-nighters in the 24-hour reading room",
+    "lines": [
+     "The 24-hour reading room is called Miraero, 'toward the future'. The motto is 'the future in our hands'.",
+     "So we insist that pulling an all-nighter means we're heading to the future. Half seriously.",
+     "During exams a seat ticket is as precious as gold. Arrive late in the morning and there's nowhere to sit.",
+     "Someone dropped a seat ticket. Put it to good use."
+    ]
+   }
+  },
+  {
+   "id": "fishkeeper",
+   "icon": "🐟",
+   "n": "양어장 당번 학생",
+   "role": "아침저녁으로 물고기 밥을 챙기는 수산 동아리 회원",
+   "at": {
+    "area": "^양어장$"
+   },
+   "trail": "fossils",
+   "find": "fishfood",
+   "lines": [
+    "캠퍼스 안에 물고기 키우는 못이 있다고 하면 다들 놀라요.",
+    "이 학교 한쪽 뿌리가 1941년 수산 학교라서요. 그 뿌리가 지금도 여기서 헤엄쳐요.",
+    "얘들은 저보다 규칙적으로 먹어요. 저는 시험 기간에 밥을 자주 거르는데 말이죠.",
+    "물고기 밥 한 줌 남겨 뒀어요. 수산질병관리원이랑 청운관 공룡까지 둘러보는 길도 있어요."
+   ],
+   "en": {
+    "n": "Fish pond duty student",
+    "role": "A fisheries club member who feeds the fish morning and evening",
+    "lines": [
+     "People are always surprised there's a fish pond on campus.",
+     "One of this school's roots is a fisheries school from 1941. That root still swims here.",
+     "These fish eat more regularly than I do. I skip meals a lot during exams.",
+     "I left a handful of fish food out. There's also a route to the fish clinic and the dinosaur in Cheongun Hall."
+    ]
+   }
+  },
+  {
+   "id": "runwaywalker",
+   "icon": "✈️",
+   "n": "대운동장 새벽 걷기 주민",
+   "role": "새벽마다 운동장을 도는 동네 주민",
+   "at": {
+    "spot": "field",
+    "area": "^대운동장$"
+   },
+   "trail": "fromsea",
+   "find": "runway",
+   "lines": [
+    "부산은 언덕이 많은데 이 캠퍼스는 참 평평하지요.",
+    "한국전쟁 때 이 일대가 미8군 임시 사령부랑 비행장으로 쓰였다고 해요.",
+    "그래서 평지가 됐는지도 모르지요. 걷기엔 이만한 데가 없어요.",
+    "옛 활주로 이야기를 담은 작은 표지가 근처에 있을 거예요. 바다에서 온 학교 이야기도 따라 걸어 봐요."
+   ],
+   "en": {
+    "n": "Dawn walker on the main field",
+    "role": "A neighbor who circles the field every dawn",
+    "lines": [
+     "Busan is full of hills, but this campus is so flat.",
+     "During the Korean War this area served as a temporary Eighth Army headquarters and an airfield.",
+     "Maybe that's why it's level. There's no better place for a walk.",
+     "There should be a little sign about the old runway nearby. Follow the story of the school that came from the sea, too."
+    ]
+   }
+  }
  ]
 }
