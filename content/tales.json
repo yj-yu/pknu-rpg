@@ -1,5 +1,5 @@
 {
- "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」. '바다의 하루를 기록하다' 및 관련 학생, 수첩은 창작이며 실제 수치와 행사 아님. 연구 주제 출처(2026-12-04 확인): https://www.pknu.ac.kr/main/65 , https://icms.pknu.ac.kr/pkuocean , https://icms.pknu.ac.kr/bigdata/615 , https://www.pknu.ac.kr/main/53?action=view&no=725344 .",
  "trails": [
   {
    "id": "fromsea",
@@ -266,6 +266,80 @@
     "n": "From Baekgyeong Plaza to Miraero",
     "intro": "In 2022 a road through campus became a walking plaza. Spend a day walking from the cherry blossom plaza to the festival lawn, the theater, the all night reading room, and the alley across from the main gate."
    }
+  },
+  {
+   "id": "oceandata",
+   "icon": "🌊",
+   "n": "바다의 하루를 기록하다",
+   "intro": "창작 퀘스트: 해양 관측 동아리의 가상 전시를 준비한다. 실제 해양학 연구 주제를 참고해, 가상의 수온 기록을 비교하고 바다를 읽는 법을 배워 보자.",
+   "xp": 90,
+   "steps": [
+    {
+     "at": {
+      "near": "^환경해양관$"
+     },
+     "n": "환경해양관",
+     "t": "가상 관측 계획을 세운다. 오전과 오후의 수온을 같은 깊이에서 기록하고, 측정 시각도 적기로 했다.",
+     "en": {
+      "n": "Environmental and Marine Sciences Building",
+      "t": "Plan a simulated survey. Record morning and afternoon water temperatures at the same depth, and note the measurement times."
+     }
+    },
+    {
+     "at": {
+      "near": "^자연과학1관$"
+     },
+     "n": "자연과학1관",
+     "t": "연습 자료에는 오후 기록 하나가 비어 있다. 숫자를 추측해 채우지 않고 누락으로 표시한다. 이제 비교할 수 있는 기록만 골랐다.",
+     "en": {
+      "n": "Natural Science Building 1",
+      "t": "One afternoon value is missing in the practice dataset. Mark it as missing rather than inventing a number. Select only comparable records."
+     }
+    },
+    {
+     "at": {
+      "near": "^해양공동연구관$"
+     },
+     "n": "해양공동연구관",
+     "t": "가상 자료에서 오전 18도, 오후 20도를 읽었다. 차이는 2도지만 하루의 기록만으로 장기 변화를 결론 내리지는 않는다.",
+     "en": {
+      "n": "Joint Ocean Research Building",
+      "t": "Read 18°C in the morning and 20°C in the afternoon in the simulated dataset. The difference is 2°C, but one day's readings cannot establish a long-term trend."
+     }
+    },
+    {
+     "at": {
+      "near": "^학술정보관$"
+     },
+     "n": "학술정보관",
+     "t": "가상 전시 안내문에 관측 시각, 깊이, 누락 자료, 출처를 적었다. 친구들이 수치를 직접 확인할 수 있도록 표를 정리하고 마지막 질문을 풀자.",
+     "en": {
+      "n": "Academic Information Hall",
+      "t": "Add time, depth, missing values and sources to the simulated exhibit label. Organize a table so visitors can check the numbers, then answer the final question."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "오후 수온 기록 하나가 비어 있을 때 가장 좋은 방법은?",
+    "o": [
+     "평균을 실제 측정값인 것처럼 적기",
+     "누락으로 표시하고 비교 가능한 자료만 사용하기",
+     "모든 기록을 지우기"
+    ],
+    "a": 1,
+    "en": {
+     "q": "What should you do if an afternoon temperature reading is missing?",
+     "o": [
+      "Write the average as if it were measured",
+      "Mark it missing and use comparable data only",
+      "Delete every record"
+     ]
+    }
+   },
+   "en": {
+    "n": "A Day in the Ocean's Diary",
+    "intro": "Fictional quest: prepare a simulated exhibit for an ocean observation club. Inspired by real ocean science, compare imaginary temperature readings and learn how to interpret them."
+   }
   }
  ],
  "finds": [
@@ -454,6 +528,21 @@
     "h": "Home of the people who stroll to the beach"
    },
    "h": "바다 산책 다녀온 사람들이 사는 집"
+  },
+  {
+   "id": "oceandatalog",
+   "icon": "📓",
+   "n": "가상 해양 관측 수첩",
+   "d": "수온과 깊이, 시각을 기록하는 게임 속 연습 수첩. 실제 관측 자료는 아니다.",
+   "at": {
+    "near": "^해양공동연구관$"
+   },
+   "h": "바다를 공동으로 연구하는 건물 곁",
+   "en": {
+    "n": "Practice ocean observation notebook",
+    "d": "An in-game notebook for recording temperature, depth and time. It contains no real observations.",
+    "h": "Beside the building where researchers study the ocean together"
+   }
   }
  ],
  "folks": [
@@ -623,6 +712,41 @@
     "웅비탑까지 갔다 왔어요? 창학 100주년에 세운 거라 아직 반짝반짝하지요.",
     "새벽에 와 봐요. 운동장에 안개가 낮게 깔리면 정말 활주로처럼 보여요."
    ]
+  },
+  {
+   "id": "oceandataguide",
+   "icon": "🌡️",
+   "n": "해양 관측 전시 준비생",
+   "role": "가상의 해양 관측 전시를 준비하는 창작 학생",
+   "at": {
+    "near": "^환경해양관$"
+   },
+   "trail": "oceandata",
+   "find": "oceandatalog",
+   "lines": [
+    "바다에도 일기가 있다면 어떤 숫자를 적을까요?",
+    "오늘은 실제 바다에 나가지 않고 가상 자료로 연습해요.",
+    "수온만큼 측정 시각과 깊이도 중요하죠. 빈칸은 빈칸으로 남겨요.",
+    "해양공동연구관 곁에 연습용 관측 수첩도 있어요."
+   ],
+   "after": [
+    "전시 준비 끝! 숫자 하나보다 기록을 어떻게 남겼는지가 더 중요했어요.",
+    "다음에는 여러 날의 가상 관측을 비교해 보고 싶어요."
+   ],
+   "en": {
+    "n": "Ocean exhibit student",
+    "role": "A fictional student preparing a simulated ocean observation exhibit",
+    "lines": [
+     "If the ocean kept a diary, what numbers would it write?",
+     "Today we will practice with simulated data without going to sea.",
+     "Time and depth matter as much as temperature. Leave missing values missing.",
+     "There is a practice notebook near the joint ocean research building."
+    ],
+    "after": [
+     "The exhibit is ready! How we recorded the readings mattered more than a single number.",
+     "Next time I would love to compare several days of simulated observations."
+    ]
+   }
   }
  ],
  "clubs": [
