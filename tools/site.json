@@ -46,29 +46,117 @@
   ]
  ],
  "overrides": {
+  "미래관": {
+   "fl": 7,
+   "fs": "glass"
+  },
   "대학본부": {
-   "en": "Administration Building"
+   "en": "Administration Building",
+   "fl": 5,
+   "fs": "stone"
   },
   "환경해양관": {
-   "en": "Environmental and Marine Sciences Building"
+   "en": "Environmental and Marine Sciences Building",
+   "fl": 9,
+   "fs": "stone"
   },
   "인문사회경영관": {
-   "en": "Humanities, Social Sciences and Business Building"
+   "en": "Humanities, Social Sciences and Business Building",
+   "fl": 14,
+   "k": "lecture",
+   "fs": "glass"
   },
   "양어장관리사": {
    "en": "Fish Farm Office"
   },
   "해양수산 LMO격리사육동": {
-   "en": "Marine LMO Isolation Facility"
+   "en": "Marine LMO Isolation Facility",
+   "fl": 2,
+   "k": "lab"
   },
   "선박공작실": {
    "en": "Ship Workshop"
   },
   "야외관측소": {
-   "en": "Outdoor Observatory"
+   "en": "Outdoor Observatory",
+   "fl": 1,
+   "h": 4.5
   },
   "안전관리관": {
-   "en": "Safety Management Building"
+   "en": "Safety Management Building",
+   "fl": 2
+  }
+ },
+ "overrides_osm": {
+  "360099705": {
+   "fl": 14,
+   "k": "lecture",
+   "fs": "glass"
+  },
+  "360099706": {
+   "fl": 14,
+   "fs": "glass"
+  },
+  "480816525": {
+   "fl": 15,
+   "k": "dorm",
+   "fs": "dorm"
+  },
+  "1238066417": {
+   "fl": 10,
+   "k": "dorm",
+   "fs": "dorm"
+  },
+  "333192911": {
+   "fl": 9,
+   "fs": "stone"
+  },
+  "333192917": {
+   "fl": 5,
+   "fs": "stone"
+  },
+  "953468182": {
+   "fl": 5,
+   "fs": "ribbon"
+  },
+  "360099722": {
+   "fl": 5,
+   "fs": "stone"
+  },
+  "1239711156": {
+   "fl": 4,
+   "h": 16.4,
+   "fs": "stone"
+  },
+  "360099712": {
+   "fl": 3,
+   "h": 13.0,
+   "k": "club"
+  },
+  "1238082759": {
+   "fl": 3,
+   "h": 12.6,
+   "k": "club",
+   "fs": "stone"
+  },
+  "1112282338": {
+   "fl": 2
+  },
+  "360099710": {
+   "fl": 2,
+   "k": "lab"
+  },
+  "360355335": {
+   "fl": 1,
+   "h": 4.5
+  },
+  "360099728": {
+   "fl": 1,
+   "h": 6.2,
+   "rs": "hipped",
+   "fs": "brick",
+   "col": "#c8b89a",
+   "rcol": "#5b483a"
   }
  }
 }
