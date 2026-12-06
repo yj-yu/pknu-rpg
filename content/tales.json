@@ -340,6 +340,70 @@
     "n": "A Day in the Ocean's Diary",
     "intro": "Fictional quest: prepare a simulated exhibit for an ocean observation club. Inspired by real ocean science, compare imaginary temperature readings and learn how to interpret them."
    }
+  },
+  {
+   "id": "unpark",
+   "icon": "🕊️",
+   "n": "이웃 공원의 11시 1분",
+   "intro": "캠퍼스 남서쪽 담 너머에는 세계에 하나뿐인 유엔군 묘지가 있다. 이웃 공원의 날짜들을 따라 걸어 보고, 11월 11일 11시를 기억해 두자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "area": "^재한국 국제연합 기념공원$"
+     },
+     "n": "재한유엔기념공원",
+     "t": "1951년 1월 이 자리가 묘지로 정해졌고 그해 4월 5일 완공됐다. 1955년 유엔 총회가 한국에 유엔 묘지를 두자는 결의를 통과시켰다. 지금 한국을 포함한 11개 나라 약 2,300명이 잠들어 있다. 유엔이 관리하는 묘지는 세계에서 여기 하나뿐이다.",
+     "en": {
+      "n": "UN Memorial Cemetery in Korea",
+      "t": "The site was chosen in January 1951 and finished on April 5 that year. In 1955 the UN General Assembly voted to keep a UN cemetery in Korea. About 2,300 people from 11 countries, Korea included, rest here. It is the only cemetery in the world run under the UN."
+     }
+    },
+    {
+     "at": {
+      "area": "^평화공원$"
+     },
+     "n": "평화공원",
+     "t": "1950년대 말 이 묘지에는 1만 기 가까운 무덤이 있었지만 여러 나라가 유해를 고국으로 모셔 가면서 2천 기 남짓으로 줄었다. 1974년부터 11개 나라가 함께 꾸리는 국제관리위원회가 맡았고, 2007년 국가등록문화유산이 됐다.",
+     "en": {
+      "n": "Peace Park",
+      "t": "In the late 1950s the cemetery held close to 10,000 graves, but as countries brought their dead home the number fell to about 2,000. Since 1974 a commission of 11 countries has run it, and in 2007 it became a registered national heritage site."
+     }
+    },
+    {
+     "at": {
+      "spot": "field",
+      "area": "^대운동장$"
+     },
+     "n": "대운동장",
+     "t": "2007년부터 매년 11월 11일 오전 11시가 되면 참전국 사람들이 부산 쪽을 바라보며 1분 동안 묵념한다. '턴 투워드 부산'이다. 이 운동장에서는 고개만 남서쪽으로 돌리면 된다.",
+     "en": {
+      "n": "Main Field",
+      "t": "Since 2007, every November 11 at 11 a.m., people in the countries that fought here turn toward Busan for a minute of silence: Turn Toward Busan. From this field you only need to turn your head southwest."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "'턴 투워드 부산' 묵념은 매년 언제 할까?",
+    "o": [
+     "11월 11일 오전 11시",
+     "6월 25일 정오",
+     "4월 5일 오전 10시"
+    ],
+    "a": 0,
+    "en": {
+     "q": "When is the Turn Toward Busan minute of silence held each year?",
+     "o": [
+      "November 11, 11 a.m.",
+      "June 25, noon",
+      "April 5, 10 a.m."
+     ]
+    }
+   },
+   "en": {
+    "n": "One Minute at Eleven, Next Door",
+    "intro": "Just past the southwest fence lies the world's only UN war cemetery. Follow the dates of the park next door, and remember 11 a.m. on November 11."
+   }
   }
  ],
  "finds": [
