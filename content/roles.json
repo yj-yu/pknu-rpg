@@ -266,6 +266,65 @@
      "spot": "field"
     }
    ]
+  },
+  {
+   "id": "marine-camp",
+   "icon": "🐟",
+   "n": "바다 과학 체험 준비팀",
+   "d": "지역 청소년을 위한 가상 해양과학 체험 부스를 준비한다.",
+   "color": "#006d77",
+   "xp": 180,
+   "en": {
+    "n": "Ocean Science Camp Crew",
+    "d": "Prepare a fictional marine science activity booth for local young learners."
+   },
+   "steps": [
+    {
+     "b": "학술정보관",
+     "t": "바다소리 관찰 카드 만들기(E)",
+     "say": "파도, 빗소리, 배의 소리를 그림 기호로 구분한 연습 카드를 만든다. 소리만으로 정답을 단정하지 않기로 한다.",
+     "en": {
+      "t": "Make ocean sound cards at the library (E)",
+      "say": "You make practice cards for waves, rain and boat sounds, remembering not to assume the source from sound alone."
+     }
+    },
+    {
+     "b": "환경해양관",
+     "t": "모의 관측 결과 비교하기(E)",
+     "say": "친구가 건넨 두 장의 가상 관측표를 비교한다. 숫자 옆에 단위와 측정 시간을 먼저 적는다.",
+     "en": {
+      "t": "Compare sample observations at the marine sciences building (E)",
+      "say": "You compare two fictional observation sheets and note units and observation times first."
+     }
+    },
+    {
+     "b": "수산과학관",
+     "t": "해조류 설명판 연습하기(E)",
+     "say": "해조류의 특징을 쉬운 그림으로 바꾼다. 실물 실험 대신 모형으로 설명하는 체험을 준비한다.",
+     "en": {
+      "t": "Rehearse a seaweed display at Fisheries Science (E)",
+      "say": "You turn seaweed features into simple drawings and prepare a model-only activity."
+     }
+    },
+    {
+     "b": "청운관",
+     "t": "생물 관찰 이야기 만들기(E)",
+     "say": "박물관 앞에서 관찰과 추측을 구별하는 카드 퀴즈를 연습한다. 모르는 답은 함께 찾아보기로 한다.",
+     "en": {
+      "t": "Prepare an observation story at Cheongun Hall (E)",
+      "say": "Outside the museum you rehearse a card quiz about observation versus inference and agree to look up unknown answers together."
+     }
+    },
+    {
+     "spot": "square",
+     "t": "백경광장에서 체험 부스 리허설",
+     "say": "친구들이 관람객 역할을 맡는다. 설명을 마치자 한 친구가 말한다. 이제 바다가 조금 덜 낯설어졌어!",
+     "en": {
+      "t": "Rehearse the booth at Baekgyeong Plaza",
+      "say": "Friends play the visitors. After the rehearsal one says, The ocean feels a little more familiar now!"
+     }
+    }
+   ]
   }
  ]
 }

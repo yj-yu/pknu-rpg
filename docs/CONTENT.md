@@ -35,3 +35,8 @@
 | 학생 23,126명, 10개 단과대학 90개 전공, 두 캠퍼스 673,899㎡, 캠퍼스 사이 약 4km와 무료 셔틀 10~15분, 박물관 전시품 2,278점과 국내 두 점뿐인 실러캔스, 부경고사우루스(약 1억 4천만 년 전 초식공룡) 복원 | 영어 위키백과 「Pukyong National University」 https://en.wikipedia.org/wiki/Pukyong_National_University (2026-12-04 확인) |
 
 lore.json에 더한 near 대사 12개와 talk 4개는 지어낸 분위기 문장이다. 건물 이름은 campus.json(OpenStreetMap)을 따랐다.
+
+## 수산과학관 보정과 바다 과학 체험 준비팀 (2026-12-07)
+- 기존 수산과학관(C21)은 5층, 수산과학2관(C15)은 별도 14층 건물이다. 대학 2024-07-29 기공식 https://www.pknu.ac.kr/main/53?action=view&no=716490 및 2026-08-25 준공식 https://www.pknu.ac.kr/main/36?action=view&no=726088 , 중도일보 2026-08-26 https://www.joongdo.co.kr/web/view.php?key=20260826010008011 , 공식 캠퍼스 번호 https://www.pknu.ac.kr/main/133 확인. 기존 C21 OSM 360099706만 14층에서 5층으로 수정, 높이 20.2m는 기존 계산식 추정값. 외벽 재질은 기존 추정 유지. C15 윤곽은 현재 지도에 없어 임의로 만들지 않았다.
+- 2026-07-22~24 해양과학캠프 및 여름수산학교: 공식 부경투데이 https://www.pknu.ac.kr/main/36?action=view&no=725754 및 국제신문 https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20260724.99099007321 . 역할, 대화, 관찰 카드와 구체적인 동선은 창작. 실제 실험이나 생물 취급 없이 기존 건물 카드와 명소를 이용한다.
+- 교차 참고: https://ko.wikipedia.org/wiki/국립부경대학교 ; 나무위키 대연캠퍼스 원문은 접근 실패, 공개 미러의 건물 번호만 참고. 사진/텍스처 복제 없음. 저장된 OSM 윤곽과 고도는 그대로, 최신 원본과 Mapillary는 미조회.
